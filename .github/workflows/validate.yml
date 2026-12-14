@@ -5,10 +5,59 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
+    name: 技能结构
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: 校验技能结构与交叉引用
         run: bash tests/validate-skills.sh
+
+  lint:
+    name: 格式化与静态检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Prettier
+        run: pnpm format:check
+      - name: Markdown 结构
+        run: pnpm lint:md
+      - name: Shell 语法与静态检查
+        run: |
+          bash -n tests/*.sh skills/*/scripts/*.sh
+          if command -v shellcheck >/dev/null 2>&1; then
+            shellcheck -S warning tests/*.sh skills/*/scripts/*.sh
+          else
+            echo "::notice::未找到 shellcheck，仅做了语法检查"
+          fi
+
+  commitlint:
+    name: 提交信息
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: 校验 PR 内全部提交
+        run: pnpm exec commitlint --from "origin/${{ github.base_ref }}" --to HEAD --verbose
