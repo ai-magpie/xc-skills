@@ -49,6 +49,7 @@ Conventional Commits，`type` 只取 11 类：`feat` `fix` `docs` `style` `refac
 
 ## PR
 
+- 标准流程：`git switch -c <type>/<topic>` → push → 开 PR → 三项检查通过 → Squash merge。
 - 说清动机与影响面；`description` 变更会影响技能路由，请在 PR 里单列。
 - `main` 受分支保护：不能直接 push、不能强推或删除，只能通过 PR 合并。
 - 合并前必须通过三项 CI 检查：技能结构、格式化与静态检查、提交信息（含 PR 内每个提交）。
