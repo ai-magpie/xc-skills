@@ -47,7 +47,7 @@ description: 接手陌生代码库、第一次进项目、需要先摸清整体�
 
 选一条最短的真实路径，从入口追到存储：
 
-```
+```text
 路由 → 参数校验 → 业务编排 → 领域逻辑 → 持久化 → 返回
 ```
 
@@ -105,8 +105,8 @@ git log --format= --name-only -50 | sort | uniq -c | sort -rn | head -15
 
 ## 边界
 
-| 情况 | 走哪个技能 |
-| --- | --- |
-| 要先修一个具体故障 | `xc:troubleshooting` |
-| 要评估需求改动面 | `xc:analyzing-requirements` |
-| 要动手改 | `xc:implementing` |
+| 情况               | 走哪个技能                  |
+| ------------------ | --------------------------- |
+| 要先修一个具体故障 | `xc:troubleshooting`        |
+| 要评估需求改动面   | `xc:analyzing-requirements` |
+| 要动手改           | `xc:implementing`           |

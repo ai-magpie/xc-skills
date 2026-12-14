@@ -12,19 +12,19 @@ CI 在每个 PR 上跑同一脚本（`.github/workflows/validate.yml`）。
 
 检查项：
 
-| 项 | 规则 |
-| --- | --- |
-| references | 不允许空文件 |
-| SKILL.md | 每个技能目录必须有，首行为 `---` |
-| frontmatter | `name` 与目录名一致，`description` 非空 |
-| 命名 | 小写 kebab-case，不超过 3 个词 |
-| description | 20–250 字符，且说明使用时机 |
-| 体积 | `SKILL.md` < 20000 字节 |
-| 必备段 | 铁律、完成判据、红旗、边界 |
-| 目录卫生 | 技能目录里除 `SKILL.md` 和 `scripts/` 外不得有文件 |
-| 交叉引用 | 文中 `xc:xxx` 必须指向存在的技能 |
-| 产物路径 | 文中 `docs/xc/<段>` 必须在 `artifact-conventions.md` 里定义 |
-| README 一致性 | 技能清单与 `skills/` 目录双向对齐 |
+| 项            | 规则                                                        |
+| ------------- | ----------------------------------------------------------- |
+| references    | 不允许空文件                                                |
+| SKILL.md      | 每个技能目录必须有，首行为 `---`                            |
+| frontmatter   | `name` 与目录名一致，`description` 非空                     |
+| 命名          | 小写 kebab-case，不超过 3 个词                              |
+| description   | 20–250 字符，且说明使用时机                                 |
+| 体积          | `SKILL.md` < 20000 字节                                     |
+| 必备段        | 铁律、完成判据、红旗、边界                                  |
+| 目录卫生      | 技能目录里除 `SKILL.md` 和 `scripts/` 外不得有文件          |
+| 交叉引用      | 文中 `xc:xxx` 必须指向存在的技能                            |
+| 产物路径      | 文中 `docs/xc/<段>` 必须在 `artifact-conventions.md` 里定义 |
+| README 一致性 | 技能清单与 `skills/` 目录双向对齐                           |
 
 ## 2. 路由测试（人工 / 模型）
 
@@ -46,9 +46,9 @@ CI 在每个 PR 上跑同一脚本（`.github/workflows/validate.yml`）。
 
 ## 3. 最近一次结果
 
-| 日期 | 通过 | 需关注 | 失败 | 备注 |
-| --- | --- | --- | --- | --- |
-| 2026-12-14 | 14 | 1 | 0 | B 句在 analyzing-requirements 与 writing-plans 之间犹豫，已补交叉指向 |
+| 日期       | 通过 | 需关注 | 失败 | 备注                                                                  |
+| ---------- | ---- | ------ | ---- | --------------------------------------------------------------------- |
+| 2026-12-14 | 14   | 1      | 0    | B 句在 analyzing-requirements 与 writing-plans 之间犹豫，已补交叉指向 |
 
 ## 4. 新增技能时的最低要求
 

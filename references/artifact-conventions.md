@@ -4,7 +4,7 @@
 
 ## 目录结构
 
-```
+```text
 docs/xc/
 ├── project-profile.md          # 项目画像（各技能公共第一步，见 project-profile.md）
 ├── standards.md                # 编码规范（coding-standards 产出，被 implementing/reviewing 引用）
@@ -54,20 +54,20 @@ scope: src/order/**
 
 ## 生产者与消费者
 
-| 产物 | 谁写 | 谁读 |
-| --- | --- | --- |
-| `project-profile.md` | 任一技能首次探测后 | 全部技能 |
-| `standards.md` | `coding-standards` | `implementing`、`reviewing-changes` |
-| `env.md` | `env-setup` | `running-tests`、`troubleshooting` |
-| `mcp.md` | `mcp-setup` | `troubleshooting` |
-| `codebase/` | `understanding-codebase` | `analyzing-requirements`、`implementing` |
-| `requirements/` | `analyzing-requirements` | `writing-plans`、`design-doc` |
-| `plans/` | `writing-plans` | `implementing` |
-| `tests/` | `writing-tests`、`running-tests` | `design-doc`、`release-guide` |
-| `reviews/` | `reviewing-changes` | 合并决策 |
-| `design/` | `design-doc` | `release-guide`、测试同学 |
-| `release/` | `release-guide` | 发布执行人 |
-| `triage/` | `troubleshooting` | 复盘、防复发 |
+| 产物                 | 谁写                             | 谁读                                     |
+| -------------------- | -------------------------------- | ---------------------------------------- |
+| `project-profile.md` | 任一技能首次探测后               | 全部技能                                 |
+| `standards.md`       | `coding-standards`               | `implementing`、`reviewing-changes`      |
+| `env.md`             | `env-setup`                      | `running-tests`、`troubleshooting`       |
+| `mcp.md`             | `mcp-setup`                      | `troubleshooting`                        |
+| `codebase/`          | `understanding-codebase`         | `analyzing-requirements`、`implementing` |
+| `requirements/`      | `analyzing-requirements`         | `writing-plans`、`design-doc`            |
+| `plans/`             | `writing-plans`                  | `implementing`                           |
+| `tests/`             | `writing-tests`、`running-tests` | `design-doc`、`release-guide`            |
+| `reviews/`           | `reviewing-changes`              | 合并决策                                 |
+| `design/`            | `design-doc`                     | `release-guide`、测试同学                |
+| `release/`           | `release-guide`                  | 发布执行人                               |
+| `triage/`            | `troubleshooting`                | 复盘、防复发                             |
 
 读的时候：**存在就用，不存在就生成**。不要假设产物一定在。
 
@@ -81,13 +81,13 @@ scope: src/order/**
 
 ## 生命周期
 
-| 类型 | 何时清理 |
-| --- | --- |
-| `plans/` | 需求上线后可归档到 `plans/archive/` |
-| `triage/` | 结案后保留，作为复盘素材 |
-| `reviews/` | 合并后保留，作为变更依据 |
-| `standards.md` | 长期，随项目演进更新 |
-| `project-profile.md` | 依赖或构建方式变化时更新 |
+| 类型                 | 何时清理                            |
+| -------------------- | ----------------------------------- |
+| `plans/`             | 需求上线后可归档到 `plans/archive/` |
+| `triage/`            | 结案后保留，作为复盘素材            |
+| `reviews/`           | 合并后保留，作为变更依据            |
+| `standards.md`       | 长期，随项目演进更新                |
+| `project-profile.md` | 依赖或构建方式变化时更新            |
 
 ## 与分支的关系
 

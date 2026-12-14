@@ -37,7 +37,7 @@ description: 准备提交或推送代码时使用：切成原子提交、按约�
 
 ## 提交信息格式
 
-```
+```text
 <type>[可选 scope][可选 !]: <description>
 
 [可选 body]
@@ -53,24 +53,24 @@ description: 准备提交或推送代码时使用：切成原子提交、按约�
 
 **规范强制使用的两类**：
 
-| type | 含义 | 对应版本 |
-| --- | --- | --- |
-| `feat` | 新增功能 | MINOR |
-| `fix` | 修复 bug | PATCH |
+| type   | 含义     | 对应版本 |
+| ------ | -------- | -------- |
+| `feat` | 新增功能 | MINOR    |
+| `fix`  | 修复 bug | PATCH    |
 
 **社区通行扩展**（来自 commitlint 的 `config-conventional`，规范本身允许任意 type）：
 
-| type | 含义 |
-| --- | --- |
-| `build` | 构建系统、依赖、外部接口 |
-| `chore` | 非业务性杂务、工具配置 |
-| `ci` | 持续集成流程 |
-| `docs` | 文档 |
-| `style` | 格式、缩进、空格（不改逻辑） |
-| `refactor` | 重构（不改行为） |
-| `perf` | 性能优化 |
-| `test` | 测试用例 |
-| `revert` | 还原提交，配 `Refs: <被还原的 sha>` |
+| type       | 含义                                |
+| ---------- | ----------------------------------- |
+| `build`    | 构建系统、依赖、外部接口            |
+| `chore`    | 非业务性杂务、工具配置              |
+| `ci`       | 持续集成流程                        |
+| `docs`     | 文档                                |
+| `style`    | 格式、缩进、空格（不改逻辑）        |
+| `refactor` | 重构（不改行为）                    |
+| `perf`     | 性能优化                            |
+| `test`     | 测试用例                            |
+| `revert`   | 还原提交，配 `Refs: <被还原的 sha>` |
 
 判断口诀：**用户能感知的行为变化 → `feat` / `fix`；感知不到 → 其余**。
 
@@ -78,13 +78,13 @@ description: 准备提交或推送代码时使用：切成原子提交、按约�
 
 两种写法，至少用其一，`BREAKING CHANGE` 必须全大写：
 
-```
+```text
 feat!: 移除 v1 配置格式支持
 
 BREAKING CHANGE: 配置文件中 deprecated 字段不再被读取，需迁移到新版字段。
 ```
 
-```
+```text
 feat(config): 支持多环境配置
 
 BREAKING CHANGE: 配置结构从数组改为对象，旧配置需要一次性迁移。
@@ -98,7 +98,7 @@ BREAKING CHANGE: 配置结构从数组改为对象，旧配置需要一次性迁
 
 每行一个令牌，git trailer 形式：
 
-```
+```text
 Closes: #123
 Refs: #456
 Reviewed-by: 张三
@@ -232,8 +232,8 @@ git push origin <branch>
 
 ## 边界
 
-| 情况 | 走哪个技能 |
-| --- | --- |
+| 情况               | 走哪个技能             |
+| ------------------ | ---------------------- |
 | 提交前要先审查改动 | `xc:reviewing-changes` |
-| 不确定测试是否通过 | `xc:running-tests` |
-| 改动本身还没写完 | `xc:implementing` |
+| 不确定测试是否通过 | `xc:running-tests`     |
+| 改动本身还没写完   | `xc:implementing`      |

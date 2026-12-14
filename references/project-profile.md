@@ -14,11 +14,11 @@
 
 ### 1. 语言与运行时
 
-| 看哪 | 得到什么 |
-| --- | --- |
-| `.nvmrc`、`.tool-versions`、`.sdkmanrc` | 运行时版本 |
+| 看哪                                                                | 得到什么           |
+| ------------------------------------------------------------------- | ------------------ |
+| `.nvmrc`、`.tool-versions`、`.sdkmanrc`                             | 运行时版本         |
 | `go.mod`、`Cargo.toml`、`pyproject.toml`、`pom.xml`、`build.gradle` | 语言版本、依赖体系 |
-| `Dockerfile` / `docker-compose.yml` | 构建与运行环境 |
+| `Dockerfile` / `docker-compose.yml`                                 | 构建与运行环境     |
 
 ### 2. 命令入口
 
@@ -35,7 +35,7 @@ ls Makefile tox.ini pyproject.toml 2>/dev/null
 
 ### 3. 目录分层
 
-```
+```text
 src/ 下第一层目录 → 每个目录的职责
 ```
 
@@ -50,13 +50,13 @@ src/ 下第一层目录 → 每个目录的职责
 
 ### 5. 工程约定
 
-| 项 | 从哪看 |
-| --- | --- |
-| 提交规范 | `.commitlintrc`、`CONTRIBUTING.md` |
-| 分支策略 | CI 配置、`git branch -r` |
-| 代码检查 | `.eslintrc`、`checkstyle.xml`、`.golangci.yml` |
-| 格式化 | `.prettierrc`、`.editorconfig` |
-| CI 入口 | `.github/workflows/`、`.gitlab-ci.yml`、`Jenkinsfile` |
+| 项       | 从哪看                                                |
+| -------- | ----------------------------------------------------- |
+| 提交规范 | `.commitlintrc`、`CONTRIBUTING.md`                    |
+| 分支策略 | CI 配置、`git branch -r`                              |
+| 代码检查 | `.eslintrc`、`checkstyle.xml`、`.golangci.yml`        |
+| 格式化   | `.prettierrc`、`.editorconfig`                        |
+| CI 入口  | `.github/workflows/`、`.gitlab-ci.yml`、`Jenkinsfile` |
 
 ### 6. 版本与发布
 
@@ -75,38 +75,45 @@ date: 2026-12-14
 # 项目画像：<仓库名>
 
 ## 技术栈
+
 - 语言 / 版本：
 - 框架：
 - 包管理器：
 
 ## 命令
-| 用途 | 命令 | 备注 |
-| --- | --- | --- |
-| 构建 | `npm run build` | |
-| 测试 | `npm test` | 全量约 3 分钟 |
-| 单测子集 | `npm test -- <path>` | |
-| 静态检查 | `npm run lint` | |
-| 本地运行 | `npm run dev` | 需要先起 docker-compose |
+
+| 用途     | 命令                 | 备注                    |
+| -------- | -------------------- | ----------------------- |
+| 构建     | `npm run build`      |                         |
+| 测试     | `npm test`           | 全量约 3 分钟           |
+| 单测子集 | `npm test -- <path>` |                         |
+| 静态检查 | `npm run lint`       |                         |
+| 本地运行 | `npm run dev`        | 需要先起 docker-compose |
 
 ## 目录分层
+
 | 目录 | 职责 | 备注 |
-| --- | --- | --- |
+| ---- | ---- | ---- |
 
 ## 外部依赖
+
 | 依赖 | 类型 | 本地如何提供 |
-| --- | --- | --- |
+| ---- | ---- | ------------ |
 
 ## 工程约定
+
 - 提交规范：
 - 分支策略：
 - 格式化 / 检查：
 
 ## 版本与发布
+
 - 版本来源：
 - 发布方式：
 - 环境：
 
 ## 已知坑
+
 -
 ```
 

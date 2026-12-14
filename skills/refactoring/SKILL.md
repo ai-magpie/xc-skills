@@ -47,7 +47,7 @@ description: 代码结构混乱、要还技术债且不能改变行为时使用�
 
 ### 3. 每一步都跑测试
 
-```
+```text
 改 → 跑测试 → 绿 → 下一步
 ```
 
@@ -97,9 +97,9 @@ description: 代码结构混乱、要还技术债且不能改变行为时使用�
 
 ## 边界
 
-| 情况 | 走哪个技能 |
-| --- | --- |
-| 要加功能或修 bug | `xc:implementing` |
-| 缺测试保护 | `xc:writing-tests` |
-| 重构完要跑全量测试 | `xc:running-tests` |
-| 改公开 API | 走 `xc:implementing` + 兼容期 |
+| 情况               | 走哪个技能                    |
+| ------------------ | ----------------------------- |
+| 要加功能或修 bug   | `xc:implementing`             |
+| 缺测试保护         | `xc:writing-tests`            |
+| 重构完要跑全量测试 | `xc:running-tests`            |
+| 改公开 API         | 走 `xc:implementing` + 兼容期 |

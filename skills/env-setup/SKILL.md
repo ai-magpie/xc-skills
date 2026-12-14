@@ -17,13 +17,13 @@ description: 新机器跑不起来、需要让项目本地环境可复现并可�
 
 ### 1. 探测，不要猜
 
-| 项 | 从哪看 |
-| --- | --- |
+| 项         | 从哪看                                                                          |
+| ---------- | ------------------------------------------------------------------------------- |
 | 语言与版本 | `.nvmrc`、`.tool-versions`、`go.mod`、`pom.xml`、`pyproject.toml`、`Dockerfile` |
-| 包管理器 | `packageManager` 字段、`pnpm-lock.yaml`、`poetry.lock` |
-| 系统依赖 | `Dockerfile` 的 `apt-get`、文档里的前置说明 |
-| 外部服务 | 测试配置、`docker-compose.yml`、`application-*.yml` |
-| 环境变量 | `.env.example`、配置类、启动脚本 |
+| 包管理器   | `packageManager` 字段、`pnpm-lock.yaml`、`poetry.lock`                          |
+| 系统依赖   | `Dockerfile` 的 `apt-get`、文档里的前置说明                                     |
+| 外部服务   | 测试配置、`docker-compose.yml`、`application-*.yml`                             |
+| 环境变量   | `.env.example`、配置类、启动脚本                                                |
 
 **以文件为准，不以「我记得」为准。**
 
@@ -66,11 +66,11 @@ curl localhost:8080/health   # 期望：200
 
 按症状写：
 
-| 症状 | 原因 | 解决 |
-| --- | --- | --- |
-| `permission denied` | 脚本没有执行位 | `chmod +x scripts/*.sh` |
-| 拉包超时 | 未配置镜像 | 设置 `NPM_CONFIG_REGISTRY` |
-| 端口占用 | 上次进程未退出 | `lsof -i:8080` 后 kill |
+| 症状                | 原因           | 解决                       |
+| ------------------- | -------------- | -------------------------- |
+| `permission denied` | 脚本没有执行位 | `chmod +x scripts/*.sh`    |
+| 拉包超时            | 未配置镜像     | 设置 `NPM_CONFIG_REGISTRY` |
+| 端口占用            | 上次进程未退出 | `lsof -i:8080` 后 kill     |
 
 ### 7. 输出
 
@@ -111,8 +111,8 @@ curl localhost:8080/health   # 期望：200
 
 ## 边界
 
-| 情况 | 走哪个技能 |
-| --- | --- |
-| 要配置 MCP server | `xc:mcp-setup` |
+| 情况               | 走哪个技能           |
+| ------------------ | -------------------- |
+| 要配置 MCP server  | `xc:mcp-setup`       |
 | 环境好了但测试失败 | `xc:troubleshooting` |
-| 要跑测试验证 | `xc:running-tests` |
+| 要跑测试验证       | `xc:running-tests`   |

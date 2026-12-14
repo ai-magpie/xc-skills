@@ -4,7 +4,7 @@
 
 ## 结构
 
-```
+```text
 .
 ├── .claude-plugin/plugin.json   # 插件声明（全局安装时用）
 ├── references/                  # 跨技能共享的约定
@@ -34,28 +34,28 @@
 
 **过程型（动名词，表示一次完整的动作）**
 
-| 技能 | 职责 | 什么时候不该用 |
-| --- | --- | --- |
-| `xc:understanding-codebase` | 接手陌生代码：模块清单、入口、调用链、已知坑 | 已知坏点的定位，用 `troubleshooting` |
-| `xc:analyzing-requirements` | 需求拆解、验收标准、影响面分析 | 需求已明确到文件级，用 `writing-plans` |
-| `xc:writing-plans` | 任务级实施计划：改哪些文件、顺序、每步验收点 | 单文件小改动不值得出计划 |
-| `xc:writing-tests` | 补用例、覆盖边界条件、先写测试 | 只跑现有测试，用 `running-tests` |
-| `xc:implementing` | 依据计划与规范编码 | 改结构不改行为，用 `refactoring` |
-| `xc:refactoring` | 行为不变地调整结构，测试必须全绿 | 顺带加功能，用 `implementing` |
-| `xc:committing-changes` | 原子化提交、规范 commit message、推送 | — |
-| `xc:reviewing-changes` | 与 baseline 逐文件比对审查 | — |
-| `xc:running-tests` | 运行测试并解释结果 | 缺用例要补，用 `writing-tests` |
-| `xc:troubleshooting` | 问题定位与排查 | 需要整体理解，用 `understanding-codebase` |
+| 技能                        | 职责                                         | 什么时候不该用                            |
+| --------------------------- | -------------------------------------------- | ----------------------------------------- |
+| `xc:understanding-codebase` | 接手陌生代码：模块清单、入口、调用链、已知坑 | 已知坏点的定位，用 `troubleshooting`      |
+| `xc:analyzing-requirements` | 需求拆解、验收标准、影响面分析               | 需求已明确到文件级，用 `writing-plans`    |
+| `xc:writing-plans`          | 任务级实施计划：改哪些文件、顺序、每步验收点 | 单文件小改动不值得出计划                  |
+| `xc:writing-tests`          | 补用例、覆盖边界条件、先写测试               | 只跑现有测试，用 `running-tests`          |
+| `xc:implementing`           | 依据计划与规范编码                           | 改结构不改行为，用 `refactoring`          |
+| `xc:refactoring`            | 行为不变地调整结构，测试必须全绿             | 顺带加功能，用 `implementing`             |
+| `xc:committing-changes`     | 原子化提交、规范 commit message、推送        | —                                         |
+| `xc:reviewing-changes`      | 与 baseline 逐文件比对审查                   | —                                         |
+| `xc:running-tests`          | 运行测试并解释结果                           | 缺用例要补，用 `writing-tests`            |
+| `xc:troubleshooting`        | 问题定位与排查                               | 需要整体理解，用 `understanding-codebase` |
 
 **产物型（名词，表示交付物的种类）**
 
-| 技能 | 职责 |
-| --- | --- |
+| 技能                  | 职责                                                 |
+| --------------------- | ---------------------------------------------------- |
 | `xc:coding-standards` | 检查项目实际代码与既有规则，生成该项目专属的编程规范 |
-| `xc:design-doc` | 生成提测用的需求设计文档 |
-| `xc:release-guide` | 生成上线手册及注意事项 |
-| `xc:env-setup` | 探测项目并生成可复现的环境配置 |
-| `xc:mcp-setup` | 管理 MCP server 清单、权限边界与凭证方式 |
+| `xc:design-doc`       | 生成提测用的需求设计文档                             |
+| `xc:release-guide`    | 生成上线手册及注意事项                               |
+| `xc:env-setup`        | 探测项目并生成可复现的环境配置                       |
+| `xc:mcp-setup`        | 管理 MCP server 清单、权限边界与凭证方式             |
 
 ## 命名规则
 

@@ -103,9 +103,9 @@ git branch --show-current
 
 ## 边界
 
-| 情况 | 走哪个技能 |
-| --- | --- |
-| 改结构但不改行为 | `xc:refactoring` |
-| 缺测试要先补 | `xc:writing-tests` |
-| 实现完要跑测试 | `xc:running-tests` |
-| 实现完要提交 | `xc:committing-changes` |
+| 情况             | 走哪个技能              |
+| ---------------- | ----------------------- |
+| 改结构但不改行为 | `xc:refactoring`        |
+| 缺测试要先补     | `xc:writing-tests`      |
+| 实现完要跑测试   | `xc:running-tests`      |
+| 实现完要提交     | `xc:committing-changes` |
