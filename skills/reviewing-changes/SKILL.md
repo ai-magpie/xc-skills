@@ -7,6 +7,8 @@ description: 需要在合并或提测前，按文件逐一对照 baseline 审查
 
 以 git 里的 baseline 为准，逐文件审查本次改动，输出可定位、可执行的问题清单和合并建议。
 
+**铁律**：定位不到 `文件:行` 的问题，不算问题。
+
 **开始前说明**：使用 `xc:reviewing-changes`，逐文件对照 baseline 审查。
 
 ## 输入

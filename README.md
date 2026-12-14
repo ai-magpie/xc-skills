@@ -69,7 +69,11 @@
 
 ## 状态
 
-15 个技能的 `name` + `description` 已填写（中文）。正文进度：`committing-changes`（含校验脚本）、`reviewing-changes` 已完成，其余 13 个待写。
+15 个技能的 `name` + `description` + 正文均已完成首版。
+
+每篇统一结构：**铁律** → 何时用 → 输入 → 步骤 → 输出 → 完成判据 → 红旗 → 常见借口 → 边界。
+
+产物统一落在 `docs/xc/` 下：`requirements/`、`plans/`、`reviews/`、`tests/`、`design/`、`release/`、`triage/`、`codebase/`、`env.md`、`standards.md`、`mcp.md`。
 
 数量已达预设上限 15–16，后续新增需先证明与现有技能的边界。
 

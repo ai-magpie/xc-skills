@@ -7,6 +7,8 @@ description: 工作完成、需要提交时使用：按约定式提交规范整�
 
 按 **约定式提交（Conventional Commits 1.0.0）** 规范拆分提交、撰写提交信息并推送。
 
+**铁律**：一个提交只说一件事。说不清的那部分，说明它该被拆出去。
+
 - 规范：<https://www.conventionalcommits.org/zh-hans/v1.0.0/>
 - 与语义化版本对应：`fix` → PATCH，`feat` → MINOR，`BREAKING CHANGE` → MAJOR
 - 校验脚本：`scripts/validate-conventional.sh`（本技能自带）
