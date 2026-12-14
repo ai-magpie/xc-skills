@@ -7,9 +7,11 @@
 ```text
 .
 ├── .claude-plugin/plugin.json   # 插件声明（全局安装时用）
+├── .github/workflows/           # CI：结构校验、格式化、提交信息
 ├── references/                  # 跨技能共享的约定
 │   ├── artifact-conventions.md  # 产物目录、命名、元信息、生产者与消费者
 │   └── project-profile.md       # 项目画像模板与探测清单
+├── tests/                       # 结构校验脚本与路由用例
 └── skills/                      # 15 个独立技能，每个一个目录
     ├── understanding-codebase/SKILL.md  # 读懂陌生代码
     ├── analyzing-requirements/SKILL.md  # 需求分析
@@ -27,6 +29,8 @@
     ├── env-setup/SKILL.md               # 环境配置
     └── mcp-setup/SKILL.md               # MCP 配置管理
 ```
+
+工具链配置：`package.json`（脚本与依赖）、`.editorconfig`、`.prettierrc.json`、`.markdownlint-cli2.jsonc`、`commitlint.config.mjs`、`.husky/`。
 
 ## 技能一览
 
@@ -65,23 +69,26 @@
 4. **对象级带宾语**，说明作用对象：`understanding-codebase`、`analyzing-requirements`、`writing-plans`、`writing-tests`、`running-tests`、`committing-changes`、`reviewing-changes`。
 5. **成对关系用共享词表达**，不另造前缀：`writing-tests` / `running-tests` 同属 `-tests`，`committing-changes` / `reviewing-changes` 同属 `-changes`。前缀只留给插件名 `xc:`。
 6. 不用非通用缩写：`std`（标准库）、`env`（环境变量）、`req`（request）都不单独使用。
-7. `description` 一律以 `Use when ...` 开头，并在有冲突风险时补一句 `Not for ... — use xc:<对应技能>`。
+7. `description` 用中文写清「什么时候用」，句式统一为「……时使用」；有冲突风险时补一句「不用于……——用 `xc:<对应技能>`」。长度 20–250 字符，由校验脚本强制。
 
 ## 校验
 
 ```bash
-bash tests/validate-skills.sh
+pnpm install        # 首次：装工具链并启用 Git 钩子
+pnpm lint           # 格式化 + Markdown 结构 + 技能结构 + Shell 静态检查
+pnpm check:skills   # 只跑技能结构校验
 ```
 
-检查结构、命名、description 句式、体积上限、必备章节、目录卫生、交叉引用、产物路径与 README 一致性。CI 在每个 PR 上跑同一脚本。
-
-路由测试用例在 `tests/trigger-cases.md`，跑法与判定标准见 `tests/README.md`。
+- `tests/validate-skills.sh` 检查结构、命名、description 句式、体积上限、必备章节、目录卫生、交叉引用、产物路径与 README 一致性。
+- 排版归 Prettier（`.prettierrc.json`），Markdown 结构归 markdownlint-cli2（`.markdownlint-cli2.jsonc`），提交信息归 commitlint（`commitlint.config.mjs`）。
+- 提交时 `.husky/pre-commit` 跑 lint-staged，`.husky/commit-msg` 跑 commitlint；钩子失败要修，不要 `--no-verify` 绕过。
+- 路由测试用例在 `tests/trigger-cases.md`，跑法与判定标准见 `tests/README.md`。
 
 ## 状态
 
 15 个技能的 `name` + `description` + 正文均已完成首版。
 
-每篇统一结构：**铁律** → 何时用 → 输入 → 步骤 → 输出 → 完成判据 → 红旗 → 常见借口 → 边界。
+必备章节：**铁律**、完成判据、红旗、边界（校验脚本强制）；何时用、步骤、输入、输出、常见借口按技能形态增减。
 
 `references/` 是跨技能的唯一事实源：产物路径与命名看 `artifact-conventions.md`，项目探测看 `project-profile.md`，技能正文不重复定义。
 
