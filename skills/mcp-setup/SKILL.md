@@ -1,4 +1,4 @@
 ---
 name: mcp-setup
-description: Use when MCP servers must be declared and governed: inventory, read/write permissions, credential handling, and validation.
+description: 需要声明和治理 MCP server 时使用：清单、读写权限、凭证处理、校验。
 ---

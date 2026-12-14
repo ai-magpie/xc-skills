@@ -1,4 +1,4 @@
 ---
 name: analyzing-requirements
-description: Use when a product requirement arrives and must be turned into scope, acceptance criteria, and impact surface before planning or coding. Not for turning a settled spec into tasks — use xc:writing-plans.
+description: 产品需求刚到手、需要先拆出范围、验收标准和影响面时使用。不用于把已明确的规格拆成任务——用 xc:writing-plans。
 ---

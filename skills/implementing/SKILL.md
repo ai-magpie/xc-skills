@@ -1,4 +1,4 @@
 ---
 name: implementing
-description: Use when a plan or a settled requirement is ready and code must be written or changed to satisfy it. Not for restructuring without behavior change — use xc:refactoring.
+description: 计划或需求已就绪、需要写或改代码来实现时使用。不用于不改行为的结构调整——用 xc:refactoring。
 ---

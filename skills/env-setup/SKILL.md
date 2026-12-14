@@ -1,4 +1,4 @@
 ---
 name: env-setup
-description: Use when a project's local environment must be reproducible and documented: toolchain, dependencies, commands, and verification.
+description: 需要让项目本地环境可复现并可交接时使用：工具链、依赖、命令、验证方式。
 ---

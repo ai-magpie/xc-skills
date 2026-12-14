@@ -1,4 +1,4 @@
 ---
 name: reviewing-changes
-description: Use when a branch or working tree must be reviewed file by file against a baseline, before merge or test submission.
+description: 需要在合并或提测前，按文件逐一对照 baseline 审查改动时使用。
 ---

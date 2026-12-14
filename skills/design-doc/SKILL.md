@@ -1,4 +1,4 @@
 ---
 name: design-doc
-description: Use when preparing a test submission and a requirement design document is required to describe the change.
+description: 准备提测、需要产出需求设计文档描述本次变更时使用。
 ---

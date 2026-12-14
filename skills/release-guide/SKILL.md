@@ -1,4 +1,4 @@
 ---
 name: release-guide
-description: Use when producing the release runbook: impact surface, rollout and gray strategy, rollback, monitoring, and cautions.
+description: 需要产出上线手册时使用：影响面、发布与灰度策略、回滚、监控、注意事项。
 ---

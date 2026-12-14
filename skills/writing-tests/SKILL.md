@@ -1,4 +1,4 @@
 ---
 name: writing-tests
-description: Use when the behavior under change lacks test coverage, including writing tests before the implementation. Not for running or interpreting existing suites — use xc:running-tests.
+description: 要改的行为缺少测试覆盖时使用，包括先写测试再实现。不用于运行和解释已有测试——用 xc:running-tests。
 ---
