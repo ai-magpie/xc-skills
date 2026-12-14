@@ -1,0 +1,10 @@
+{
+  "name": "xc",
+  "version": "0.1.0",
+  "description": "编程专家技能组：需求分析、编码、提交、逐文件审查、测试验证、设计文档、上线手册、问题排查、环境配置、MCP 配置、编程规范，共 11 项独立能力。",
+  "author": {
+    "name": "ai-magpie"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "agent-skills", "coding", "code-review", "workflow"]
+}
