@@ -14,7 +14,7 @@
     ├── coding-standards/SKILL.md  # 从项目检查得出编程规范
     ├── env-setup/SKILL.md         # 项目环境配置
     ├── mcp-setup/SKILL.md         # MCP 配置管理
-    ├── req-analysis/SKILL.md      # 需求分析
+    ├── requirements/SKILL.md      # 需求分析
     ├── implement/SKILL.md         # 编码实现
     ├── commit/SKILL.md            # 提交与推送
     ├── review/SKILL.md            # 逐文件审查
@@ -31,7 +31,7 @@
 | `xc:coding-standards` | 检查项目实际代码与既有规则，生成该项目专属的编程规范 |
 | `xc:env-setup` | 探测项目并生成可复现的环境配置 |
 | `xc:mcp-setup` | 管理 MCP server 清单、权限边界与凭证方式 |
-| `xc:req-analysis` | 需求拆解、验收标准、影响面分析 |
+| `xc:requirements` | 需求拆解、验收标准、影响面分析 |
 | `xc:implement` | 依据需求与规范编码 |
 | `xc:commit` | 原子化提交、规范 commit message、推送 |
 | `xc:review` | 与 baseline 逐文件比对审查 |
