@@ -8,8 +8,8 @@
 .
 ├── .claude-plugin/plugin.json   # 插件声明（全局安装时用）
 ├── references/                  # 跨技能共享的约定
-│   ├── artifact-conventions.md  # 产物目录与命名
-│   └── project-profile.md       # 项目画像模板
+│   ├── artifact-conventions.md  # 产物目录、命名、元信息、生产者与消费者
+│   └── project-profile.md       # 项目画像模板与探测清单
 └── skills/                      # 15 个独立技能，每个一个目录
     ├── understanding-codebase/SKILL.md  # 读懂陌生代码
     ├── analyzing-requirements/SKILL.md  # 需求分析
@@ -72,6 +72,8 @@
 15 个技能的 `name` + `description` + 正文均已完成首版。
 
 每篇统一结构：**铁律** → 何时用 → 输入 → 步骤 → 输出 → 完成判据 → 红旗 → 常见借口 → 边界。
+
+`references/` 是跨技能的唯一事实源：产物路径与命名看 `artifact-conventions.md`，项目探测看 `project-profile.md`，技能正文不重复定义。
 
 产物统一落在 `docs/xc/` 下：`requirements/`、`plans/`、`reviews/`、`tests/`、`design/`、`release/`、`triage/`、`codebase/`、`env.md`、`standards.md`、`mcp.md`。
 
