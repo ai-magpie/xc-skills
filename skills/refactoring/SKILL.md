@@ -1,6 +1,6 @@
 ---
 name: refactoring
-description: 需要在不改变行为的前提下重构现有代码时使用，以测试作为安全网。不用于加功能或修 bug——用 xc:implementing。
+description: 代码结构混乱、要还技术债且不能改变行为时使用，以测试作为安全网。加功能或修 bug，用 xc:implementing。
 ---
 
 # 行为不变的重构

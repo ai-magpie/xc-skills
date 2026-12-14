@@ -1,6 +1,6 @@
 ---
 name: implementing
-description: 计划或需求已就绪、需要写或改代码来实现时使用。不用于不改行为的结构调整——用 xc:refactoring。
+description: 计划或需求已就绪、需要新增功能或修改行为时使用：照着计划改代码。不改变行为的结构调整，用 xc:refactoring。
 ---
 
 # 编码实现

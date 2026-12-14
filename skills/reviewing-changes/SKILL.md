@@ -1,6 +1,6 @@
 ---
 name: reviewing-changes
-description: 需要在合并或提测前，按文件逐一对照 baseline 审查改动时使用。不用于运行测试——用 xc:running-tests。
+description: 合并或提测前需要审查改动时使用：按文件对照 baseline 逐一审查，给出问题清单和合并建议。看看改了什么、能不能合，都用它。
 ---
 
 # 逐文件审查

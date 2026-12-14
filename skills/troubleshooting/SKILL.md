@@ -1,6 +1,6 @@
 ---
 name: troubleshooting
-description: 出现故障时使用：bug、测试失败、行为异常，且根因未知。不用于摸清陌生代码库——用 xc:understanding-codebase。
+description: 出现故障时使用：报错、接口 500、测试失败、行为异常，且根因未知。代码跑不通、线上异常都从这里开始。摸清陌生代码库用 xc:understanding-codebase。
 ---
 
 # 问题排查

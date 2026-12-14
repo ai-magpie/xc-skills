@@ -1,6 +1,6 @@
 ---
 name: writing-tests
-description: 要改的行为缺少测试覆盖时使用，包括先写测试再实现。不用于运行和解释已有测试——用 xc:running-tests。
+description: 改代码或修 bug 而相关行为缺少测试覆盖时使用：补用例、覆盖边界、先写测试再实现。只执行并解释已有测试，用 xc:running-tests。
 ---
 
 # 补写测试

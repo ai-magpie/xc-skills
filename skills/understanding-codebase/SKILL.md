@@ -1,6 +1,6 @@
 ---
 name: understanding-codebase
-description: 接手陌生代码库、需要先摸清整体结构时使用：模块划分、入口、调用链、已知坑。不用于定位某个具体故障——用 xc:troubleshooting。
+description: 接手陌生代码库、第一次进项目、需要先摸清整体结构时使用：模块划分、入口、调用链、已知坑。定位某个具体故障用 xc:troubleshooting。
 ---
 
 # 读懂陌生代码

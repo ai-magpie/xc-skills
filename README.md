@@ -65,7 +65,17 @@
 4. **对象级带宾语**，说明作用对象：`understanding-codebase`、`analyzing-requirements`、`writing-plans`、`writing-tests`、`running-tests`、`committing-changes`、`reviewing-changes`。
 5. **成对关系用共享词表达**，不另造前缀：`writing-tests` / `running-tests` 同属 `-tests`，`committing-changes` / `reviewing-changes` 同属 `-changes`。前缀只留给插件名 `xc:`。
 6. 不用非通用缩写：`std`（标准库）、`env`（环境变量）、`req`（request）都不单独使用。
-7. `description` 一律以 `Use when ...` 开头，并在有冲突风险时补一句 `Not for ... — use xc:xxx`。
+7. `description` 一律以 `Use when ...` 开头，并在有冲突风险时补一句 `Not for ... — use xc:<对应技能>`。
+
+## 校验
+
+```bash
+bash tests/validate-skills.sh
+```
+
+检查结构、命名、description 句式、体积上限、必备章节、目录卫生、交叉引用、产物路径与 README 一致性。CI 在每个 PR 上跑同一脚本。
+
+路由测试用例在 `tests/trigger-cases.md`，跑法与判定标准见 `tests/README.md`。
 
 ## 状态
 

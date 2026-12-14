@@ -1,6 +1,6 @@
 ---
 name: analyzing-requirements
-description: 产品需求刚到手、需要先拆出范围、验收标准和影响面时使用。不用于把已明确的规格拆成任务——用 xc:writing-plans。
+description: 产品需求刚到手、需求不清楚或范围没定时使用：拆出范围、验收标准和影响面。已知要做什么、只差改哪些文件时，用 xc:writing-plans。
 ---
 
 # 需求分析

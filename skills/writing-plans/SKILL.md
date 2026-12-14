@@ -1,6 +1,6 @@
 ---
 name: writing-plans
-description: 需求已明确、需要产出任务级实施计划时使用：改哪些文件、按什么顺序、每步怎么验收。单文件小改动不必用。
+description: 需求已明确并有验收标准、需要排出任务级实施计划时使用：改哪些文件、什么顺序、每步怎么验收。需求本身没说清，先用 xc:analyzing-requirements。
 ---
 
 # 编写实施计划
